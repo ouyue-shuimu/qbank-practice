@@ -1,0 +1,9 @@
+{
+  "name": "毛概与习概原题练习",
+  "short_name": "原题练习",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f6",
+  "theme_color": "#163747"
+}
